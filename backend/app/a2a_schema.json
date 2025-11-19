@@ -1,0 +1,20 @@
+{
+    "id": "string",
+    "from": "string",
+    "to": "string",
+    "type": "TASK | RESULT | ERROR",
+    "task": {
+      "task_id": "string",
+      "action": "string",
+      "payload": {}
+    },
+    "context": {
+      "session_id": "string",
+      "trace_id": "string"
+    },
+    "meta": {
+      "created_at": "string",
+      "priority": "string"
+    }
+  }
+  
